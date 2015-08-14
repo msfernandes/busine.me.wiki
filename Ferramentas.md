@@ -1,5 +1,3 @@
-# Ferramentas
-
 |Ferramenta|Descrição|
 |---|---|
 |[[images/github.png]]|GitHub é um Serviço de Web Hosting Compartilhado para projetos que usam o controle de versionamento Git.|
