@@ -1,5 +1,3 @@
-# Equipe
-
 |Nome|Email|
 |---|---|
 |Carlos Oliveira| carlospecter@gmail.com|
