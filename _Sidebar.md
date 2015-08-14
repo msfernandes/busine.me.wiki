@@ -1,5 +1,5 @@
 * **[[Home]]**
-* **[[Informações]]**
+* **Informações**
     * [[Equipe]]
 * **Documentação**
     * [[Documento de Visão]]
