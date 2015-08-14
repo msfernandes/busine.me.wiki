@@ -1,6 +1,7 @@
 * **[[Home]]**
-* **Documentação**
+* **[[Informações]]**
     * [[Equipe]]
+* **Documentação**
     * [[Documento de Visão]]
     * [[Licença]]
 * **Manuais**
