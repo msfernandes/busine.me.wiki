@@ -1,5 +1,3 @@
-# Licença
-
 GNU General Public License
 ==========================
 
