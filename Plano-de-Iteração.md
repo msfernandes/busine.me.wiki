@@ -9,4 +9,4 @@ O projeto será dividido por sprints de uma semana, e possui 4 marcos, que são 
 |Sprint 4|4 pts|31/08/15<br>06/09/15|- Criar glossário (1 pt)<br>- Criar especificação de requisitos suplementares (2 pts)<br>- Criar manual de instalação (1 pts)|
 |**Release 1**|**43 pts**|**14/09/15
 
-Para acompanhamento das atividades, acessar (página de milestones)[https://github.com/msfernandes/busine.me/milestones].
+Para acompanhamento das atividades, acessar página de [milestones](https://github.com/msfernandes/busine.me/milestones).
