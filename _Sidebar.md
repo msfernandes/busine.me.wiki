@@ -1,11 +1,12 @@
 * **[[Home]]**
-* **Informações**
+* **Documentos de Projeto**
     * [[Equipe]]
     * [[Ferramentas]]
-* **Documentação**
     * [[Plano de Iteração]]
+    * [[Licença]]
+* **Documentos de Negócio**
     * [[Documento de Visão]]
     * [[Modelo de Domínio]]
+* **Documentos de Design**
     * [[Documento de Arquitetura]]
-    * [[Licença]]
 * **Manuais**
