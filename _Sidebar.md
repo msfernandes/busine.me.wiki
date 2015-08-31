@@ -8,6 +8,7 @@
     * [[Regras de Negócio]]
     * [[Documento de Visão]]
     * [[Modelo de Domínio]]
+    * [[Protótipos]]
 * **Documentos de Design**
     * [[Documento de Arquitetura]]
 * **Manuais**
