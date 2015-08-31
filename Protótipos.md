@@ -1,4 +1,4 @@
 ## Tela inicial - Home
-[[images/home1]]
-[[images/home2]]
-[[images/home3]]
+[[images/home1.png]]
+[[images/home2.png]]
+[[images/home3.png]]
