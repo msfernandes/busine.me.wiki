@@ -19,3 +19,37 @@ pode acessar os dados a partir de qualquer navegador da internet ao entrar em co
 aplicativo o usuário tomara contato com o view em seguida executara ações logicas a partir da
 controller e acessará o banco por meio da model.
 </p>
+
+### Enviar sugestão
+<p align="justify">
+É permitido ao usuário enviar sugestões relacionadas ao sistema, seu uso e/ou sua base de dados.
+Com isso, pode-se sugerir uma alteração nos horários de alguma linha que possa não estar em conformidade
+com a realidade e/ou sugerir a inclusão de novas linhas.
+</p>
+
+### Visualizar linha
+<p align="justify">
+Ao encontrar uma linha para visualizar mais dados sobre a mesma, a partir da busca ou visualização
+de linhas favoritadas. Aqui o usuário terá uma visualização geral da linha selecionada, seus horários
+e intinerário.
+</p>
+
+### Favoritar linha
+<p align="justify">
+É possível favoritar linhas para acesso mais rápido na tela inicial do usuário. Essas
+linhas estarão em destaque para que o usuário não necessite buscá-las novamente utilizando
+a busca do aplicativo.
+</p>
+
+### Publicar post
+<p align="justify">
+Dentro do campo de visualização de linha é possível publicar, sinalizando que você está
+utilizando esta linha. Com isso, podemos ter um registro de utilização da linha, as
+paradas em que ele passa para os passageiros entrarem e os horários aproximados.
+</p>
+
+### Avaliar post
+<p align="justify">
+É possível também avaliar outras publicações de outros usuários, para assim poder validar
+e assim evitar/minimizar informações erradas em relação às linhas.
+</p>
