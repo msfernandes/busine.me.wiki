@@ -14,3 +14,5 @@
     * [[Diagrama de Classes]]
     * [[Documento de Arquitetura]]
 * **Manuais**
+    * [[Configurar Ambiente]]
+    * [[Instruções SASS e CSS]]
