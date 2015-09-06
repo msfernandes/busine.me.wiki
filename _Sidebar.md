@@ -11,5 +11,6 @@
     * [[Regras de Negócio]]
     * [[Protótipos]]
 * **Documentos de Design**
+    * [[Diagrama de Classes]]
     * [[Documento de Arquitetura]]
 * **Manuais**
