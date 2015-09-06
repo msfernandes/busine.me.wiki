@@ -5,9 +5,10 @@
     * [[Plano de Iteração]]
     * [[Licença]]
 * **Documentos de Negócio**
-    * [[Regras de Negócio]]
     * [[Documento de Visão]]
     * [[Modelo de Domínio]]
+    * [[Especificação Suplementar]]
+    * [[Regras de Negócio]]
     * [[Protótipos]]
 * **Documentos de Design**
     * [[Documento de Arquitetura]]
