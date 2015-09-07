@@ -12,6 +12,7 @@ Este documento contém os requisitos que não foram documentados nos casos de us
 
 * O sistema deverá seguir os novos padrões de design do Google, o [Material Design](https://www.google.com/design/spec/material-design/introduction.html#).
 * O sistema deverá prover uma página com as perguntas frequentes, para facilitar o acesso às informações.
+* O sistema deverá utilizar a linguagem do navegador do usuário, caso a linguagem não seja suportada, o idioma padrão será o inglês.
 
 ###Confiabilidade
 
