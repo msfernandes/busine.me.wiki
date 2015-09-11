@@ -13,6 +13,7 @@
 * **Documentos de Design**
     * [[Diagrama de Classes]]
     * [[Documento de Arquitetura]]
+    * [[Contratos de Operações]]
 * **Manuais**
     * [[Configurar Ambiente]]
     * [[Instruções SASS e CSS]]
