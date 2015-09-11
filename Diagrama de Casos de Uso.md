@@ -1,5 +1,3 @@
-## Visão de Caso de Uso
-
 [[images/use-case-diagram.png]]
 
 ### Manter Usuário
