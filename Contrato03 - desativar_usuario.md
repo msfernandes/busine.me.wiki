@@ -1,5 +1,3 @@
-###alterar_usuario
-
 - **Parâmetros**: user (*User*)
 
 ####Referências Cruzadas

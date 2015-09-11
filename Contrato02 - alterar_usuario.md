@@ -1,5 +1,3 @@
-###alterar_usuario
-
 - **Parâmetros**: name (*str*), email (*str*), username (*str*), password (*str*)
 
 ####Referências Cruzadas
