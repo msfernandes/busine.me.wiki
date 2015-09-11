@@ -10,6 +10,6 @@
 
 ####Pós-Condições
 
-1. O sistema retorna todas as linhas que começam com parâmetro passado.
+1. O sistema retornou todas as linhas que começam com parâmetro passado.
 
 [[images/contrato-search-lines.png]]

@@ -1,10 +1,11 @@
-###Manter Usuário
+###UC01 - Manter Usuário
 
 * [[Contrato01 - criar_usuario]]
 * [[Contrato02 - alterar_usuario]]
 * [[Contrato03 - desativar_usuario]]
 * [[Contrato04 - login]]
 
-###Buscar Linhas
+###UC02 - Buscar Linhas
 
 * [[Contrato05 - buscar_linhas]]
+* [[Contrato06 - busca_avancada]]
