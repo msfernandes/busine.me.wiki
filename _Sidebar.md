@@ -13,7 +13,7 @@
     * [[Glossário]]
 * **Documentos de Design**
     * [[Diagrama de Classes]]
-    * [[Diagrama de Casos de Uso]]
+    * [[Especificação de Casos de Uso]]
     * [[Documento de Arquitetura]]
     * [[Contratos de Operações]]
 * **Manuais**
