@@ -6,7 +6,7 @@
 
 > UC-01: [Manter Usuário](UC-01)
 
-> UC-02: [Buscar Linhas](UC-02)
+> UC-02: [Buscar Linha](UC-02)
 
 > UC-03: [Enviar Sugestão](UC-03)
 
@@ -18,4 +18,4 @@
 
 > UC-07: [Avaliar Post](UC-07)
 
-> UC-08: [Atualizar Linhas](UC-08)
+> UC-08: [Atualizar Linha](UC-08)
