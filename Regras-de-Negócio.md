@@ -8,4 +8,5 @@
 |RN06|Realizar review|É necessário fazer uma review do post anterior referente a linha que pretenda fazer um post. Dessa forma mantendo reputação dos usuário.|Média.|Ação necessária para manter as informações sobre o ônibus sempre atualizadas.|
 |RN07|Tipo de review|A avaliação feita pelos usuários podem ser: positivas, neutras ou negativas.|Média. Pode ser alterada a partir de um feedback futuro dos usuários.|Sistema de classificação escolhido pelo time de desenvolvimento.|
 |RN08|Validação de Username|O sistema não aceitará o cadastro de um nome de usuário que já exista.|Baixa.|Requisito necessário para validação no sistema.|
-|RN09|Desativar Usuário|O usuário poderá desativar seu cadastro sem que seus dados sejam apagados da base de dados.|Média. |Decisão tomada pela equipe de desenvolvimento.|
+|RN09|Validação de email|O sistema não aceitará o cadastro de um email que já exista.|Baixa.|Requisito necessário para validação no sistema.|
+|RN10|Desativar Usuário|O usuário poderá desativar seu cadastro sem que seus dados sejam apagados da base de dados.|Média. |Decisão tomada pela equipe de desenvolvimento.|
