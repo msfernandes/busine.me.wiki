@@ -2,7 +2,7 @@
 
 ## Termos usados no projeto.
 
-|:----:|:----:|
+|||
 |-------------------|---------------------------------------------------------------------------------------------------|
 | Terminal          | Ponto de partida ou chegada de um determinado ônibus.                                             |            																																
 | Login             | Modo do usuário acessar o sistema, pode ser entendido como login.                                 |
