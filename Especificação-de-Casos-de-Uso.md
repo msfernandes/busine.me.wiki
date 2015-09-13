@@ -17,3 +17,5 @@
 > UC-06: [Publicar Post](UC-06)
 
 > UC-07: [Avaliar Post](UC-07)
+
+> UC-08: [Atualizar Linhas](UC-08)
