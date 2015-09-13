@@ -2,11 +2,11 @@
 
 ## Definições, Acrônimos e Abreviações
 
-| Terminal     			|  ponto de partida ou chegada de um determinado ônibus.  
+| Terminal | ponto de partida ou chegada de um determinado ônibus.  
 |-------------|-------------------------------------------------------------------------------|             																																
-| Login                         |  modo do usuário acessar o sistema, pode ser entendido como login.  
+| Login | modo do usuário acessar o sistema, pode ser entendido como login.  
 |-------------|-------------------------------------------------------------------------------| 
-| Check-in      momento em que o usuario envia sua localização.
+| Check-in | momento em que o usuario envia sua localização.
 |-------------|-------------------------------------------------------------------------------|
 
 Post - comentário feito pelo usuario em realação a dado onibus.
