@@ -2,7 +2,7 @@
 
 [[images/use-case-diagram.png]]
 
-##Especificação de Casos de Uso
+#Especificação de Casos de Uso
 
 ### Manter Usuário
 
