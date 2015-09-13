@@ -10,6 +10,7 @@
     * [[Especificação Suplementar]]
     * [[Regras de Negócio]]
     * [[Protótipos]]
+    * [[Glossário]]
 * **Documentos de Design**
     * [[Diagrama de Classes]]
     * [[Diagrama de Casos de Uso]]
