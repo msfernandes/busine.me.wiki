@@ -2,6 +2,7 @@
 
 ## Definições, Acrônimos e Abreviações
 
+|---------------------------------------------------------------------------------|
 |Terminal | ponto de partida ou chegada de um determinado ônibus.|
 
 |Login |  modo do usuário acessar o sistema, pode ser entendido como login.|
@@ -21,4 +22,4 @@ DFTrans - Transporte Urbano do Distrito Federal.
 Browser - navegador utilizado para acessar à internet.
 
 DF - Distrito Federal
-
+|--------------------------------------------------------------------------------|
