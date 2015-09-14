@@ -5,8 +5,8 @@ O projeto será dividido por sprints de uma semana, e possui 4 marcos, que são 
 |Sprint 0|7 pts|10/08/15<br>16/08/15|- Configurar servidor de CI (2 pts)<br>- Configurar repositório (2 pts)<br>- Criar wiki (1 pt)<br>- Criar plano de iteração (2 pts)|
 |Sprint 1|7 pts|17/08/15<br>23/08/15|- Criar diagrama de caso de uso (2 pts)<br>- Criar modelo de domínio (2 pts)<br>- Criar documento de visão (3 pts)<br>- Criar documento de arquitetura (2 pts)|
 |Sprint 2|10 pts|24/08/15<br>30/08/15|- Criar regras de negócio (2 pts)<br>- Criar especificação de requisitos (3 pts)<br>- Fazer protótipos (2 pts)<br>- Configurar Heroku+Codeship (3 pts)|
-|Sprint 3|13 pts|07/09/15<br>13/09/15|- Manter usuário (8 pts)<br>- Buscar linhas (5 pts)|
-|Sprint 4|4 pts|31/08/15<br>06/09/15|- Criar glossário (1 pt)<br>- Criar especificação de requisitos suplementares (2 pts)<br>- Criar manual de instalação (1 pts)|
+|Sprint 3|13 pts|31/08/15<br>06/09/15|- Manter usuário (8 pts)<br>- Buscar linhas (5 pts)|
+|Sprint 4|4 pts|07/09/15<br>13/09/15|- Criar glossário (1 pt)<br>- Criar especificação de requisitos suplementares (2 pts)<br>- Criar manual de instalação (1 pts)|
 |**Release 1**|**43 pts**|**14/09/15**|
 
 Para acompanhamento das atividades, acessar página de [milestones](https://github.com/msfernandes/busine.me/milestones).
