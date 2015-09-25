@@ -112,6 +112,6 @@ Funcionalidade Propostas:
 
 ### Perspectiva do Produto
 
-O Busine.me espera alavancar o desenvolvimento do transporte publico como um meio de transporte mais econômico e amigável ambientalmente e, com isto, contribuir para a mobilidade urbana e o desenvolvimento das cidades.
+O Busine.me pretende ajudar a disseminar a visão do transporte publico como um meio de transporte mais econômico e amigável ambientalmente e, com isto, contribuir para a mobilidade urbana e o desenvolvimento das cidades.
 O sistema oferece uma noção aproximado da posição e do momento de chegada de uma dada linha de ônibus numa parada, através da colaboração social. Isso permite que os próprios usuários descreve como determinada linha de ônibus está naquele momento.
 Sem a necessidade de quaisquer instalações externas, todas as suas funcionalidades estarão disponíveis a quem possuir um browser e um dispositivo com sistema GPS integrado. Com usuários participando ativamente da visualização das linhas de ônibus, a proposta também passa a ser a de fiscalização, já que todos terão acesso à como as empresas concessionárias se comportam com relação às linhas que são responsáveis (cumprem horários ou carregam mais pessoas que o permitido).
