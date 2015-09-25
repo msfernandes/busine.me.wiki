@@ -16,6 +16,7 @@
     * [[Especificação de Casos de Uso]]
     * [[Documento de Arquitetura]]
     * [[Contratos de Operações]]
+    * [[Cartões CRC]]
 * **Manuais**
     * [[Configurar Ambiente]]
     * [[Instruções SASS e CSS]]
