@@ -8,8 +8,8 @@ O projeto será dividido por sprints de uma semana, e possui 4 marcos, que são 
 |Sprint 3|13 pts|31/08/15<br>06/09/15|- Manter usuário (8 pts)<br>- Buscar linhas (5 pts)|
 |Sprint 4|4 pts|07/09/15<br>13/09/15|- Criar glossário (1 pt)<br>- Criar especificação de requisitos suplementares (2 pts)<br>- Criar manual de instalação (1 pts)|
 |**Release 1**|**43 pts**|**14/09/15**|
-|Sprint 5|X pts|28/09/15<br>04/10/15|- Atualizar Plano de iteração<br>- Criar documento de arquitetura<br>- Criar diagramas de sequência<br>- Atualizar diagrama de classe<br>- Atualizar diagrama de casos de uso<br>- Criar cartões CRC<br>- Atualizar modelo de domínio<br>- Atualizar protótipos de interface<br>- Descrever UC Publicar Post<br>- Descrever UC Favoritar Linha<br>- Descrever UC VIsualizar Linhas<br>- Atualizar Documento de Visão|
-|Sprint 6|X pts|05/10/15<br>08/10/15|- Implementar UC Realizar Post<br>- Implementar UC Favoritar Linha<br>- Implementar UC Visualizar Linha<br>- Atualizar regras de negócio<br>- Atualizar regras de negócio<br>- Atualizar glossário<br>- Atualizar especificação suplementar<br>- Criar Modelo de Dados|
-|**Release 2**|**X pts**|**09/10/15**|
+|Sprint 5|27 pts|28/09/15<br>04/10/15|- Atualizar Plano de iteração (1 pt)<br>- Criar documento de arquitetura (3 pts)<br>- Criar diagramas de sequência (3 pts)<br>- Criar novos contratos de operação (2 pts)<br>- Atualizar diagrama de classe (2 pts)<br>- Atualizar diagrama de casos de uso (1 pt)<br>- Criar cartões CRC (2pts)<br>- Atualizar modelo de domínio (1 pt)<br>- Atualizar protótipos de interface (2 pts)<br>- Descrever UC Publicar Post (3 pts)<br>- Descrever UC Favoritar Linha (3 pts)<br>- Descrever UC VIsualizar Linhas (3 pts)<br>- Atualizar Documento de Visão (1 pt)|
+|Sprint 6|16 pts|05/10/15<br>08/10/15|- Implementar UC Realizar Post (5 pts)<br>- Implementar UC Favoritar Linha (3 pts)<br>- Implementar UC Visualizar Linha (3 pts)<br>- Atualizar regras de negócio (1 pt)<br>- Atualizar glossário (1 pt)<br>- Atualizar especificação suplementar (1 pt)<br>- Criar Modelo de Dados (2 pts)|
+|**Release 2**|**43 pts**|**09/10/15**|
 
 Para acompanhamento das atividades, acessar página de [milestones](https://github.com/msfernandes/busine.me/milestones).
