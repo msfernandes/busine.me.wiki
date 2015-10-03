@@ -18,6 +18,8 @@
 
 ###UC05 - Favoritar Linha
 
+* [[Contrato9 - favoritar_linha]]
+
 ###UC06 - Publicar Post
 
 * [[Contrato10 - publicar_post]]
