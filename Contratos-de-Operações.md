@@ -10,6 +10,12 @@
 * [[Contrato05 - buscar_linhas]]
 * [[Contrato06 - busca_avancada]]
 
+###UC03 - Enviar Sugestão
+
+###UC04 - Visualizar Linha (Profile)
+
+###UC05 - Favoritar Linha
+
 ###UC06 - Publicar Post
 
 * [[Contrato10 - publicar_post]]
