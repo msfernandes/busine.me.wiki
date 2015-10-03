@@ -14,6 +14,8 @@
 
 ###UC04 - Visualizar Linha (Profile)
 
+* [[Contrato8 - publicar_post]]
+
 ###UC05 - Favoritar Linha
 
 ###UC06 - Publicar Post
