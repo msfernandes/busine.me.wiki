@@ -12,3 +12,4 @@
 
 1. Realizar post da linha desejada para compartilhar informações.
 
+[[images/seqDiagConOpPost.png]]
