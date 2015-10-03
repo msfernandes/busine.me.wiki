@@ -1,4 +1,4 @@
-- **Parâmetros**: linha (*str*)
+- **Parâmetros**: course (*str*), traffic (*int*), capacity (*int*), comment (*str*)
 
 ####Referências Cruzadas
 
