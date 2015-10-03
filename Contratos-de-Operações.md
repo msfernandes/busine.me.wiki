@@ -9,3 +9,7 @@
 
 * [[Contrato05 - buscar_linhas]]
 * [[Contrato06 - busca_avancada]]
+
+###UC06 - Publicar Post
+
+* [[Contrato10 - publicar_post]]
