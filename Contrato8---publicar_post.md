@@ -1,15 +1,15 @@
-- **Parâmetros**: n/a
+- **Parâmetros**: course (*str*), traffic (*int*), capacity (*int*), comment (*str*)
 
 ####Referências Cruzadas
 
-1. Caso de Uso Visualizar Linha
+1. Caso de Uso Publicar Post
 
 ####Pré-Condições
 
-* Estar na página de resultados de busca
+* Estar logado
 
 ####Pós-Condições
 
-1. Visualizar informações específicas de uma linha escolhida
+1. Realizar post da linha desejada para compartilhar informações.
 
-[[images/busline-profile-contract.png]]
+[[images/seqDiagConOpPost.png]]
