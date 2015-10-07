@@ -620,7 +620,7 @@ T
 
 <h5>* _Testes unitários_</h5> Um tipo de teste muito comum, que testa classes únicas. Este tipo de teste é bem mais simples que o de integração, e não testa tão bem uma execução completa de uma funcionalidade pelo sistema e seus atores. Contudo, é muito util, principalmente para quando são feitas mudanças no código.
 
-<h5> * _Terminal_ Ponto de partida ou chegada de um determinado ônibus.   
+<h5> * _Terminal_ </h5> Ponto de partida ou chegada de um determinado ônibus.   
 
 # U
 [A](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#a)
