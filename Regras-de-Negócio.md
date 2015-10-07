@@ -1,5 +1,5 @@
 |ID|Regra|Descrição|Mutabilidade|Fonte|
-|:---:|:---|:---|:---|:---|
+|:----:|:----|:----|:----|:----|
 |RN01|Realizar um post|Para realizar um post a respeito de uma liha de ônibus, o usuário deve estar logado para que sua identificação esteja vinculada ao post.|Baixa. Sempre será necessário que o usuário esteja logado para poder postar algo|Política adotada para permitir um grau de controle dos comentários.|
 |RN02|Acessar dados de linhas e posts|Para acessar informações a respeito de linhas, e posts dessas linhas, nâo é necessário estar logado.|Alta. Pode ser alterada para garantir a atualização nas informaçoesfetivo das linhas.|Permitir que qualquer usuário possa acessar rapidamente informações sobre determinada linha.|
 |RN03|Favoritar linhas|É necessário estar logado para favoritar linhas e visualizar suas linhas favoritadas.|Baixa.|Requisito necessário para validação no sistema.|
