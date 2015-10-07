@@ -2,25 +2,24 @@
 
 [[images/class-diagram.png]]
 
-#### GRASP Standards
+#### Padrões GRASP
 
-##### High Cohesion and Low Couplin:
+##### Alta Coesão e Baixo Acoplamento:
 
-We tried design our class diagram to be as separated as possible, with new entities for almost all substantives that we found. Doing this we keep our objects focused, manageable and understandable.
+Nós tentamos projetar nosso diagrama de classe para ser o mais separados possível, com novas entidades para quase todos os substantivos que encontramos. Fazendo isso nós mantemos nossos objetos focado, gerenciável e compreensível.
 
-This helps with low coupling standard as well, even though our design has some coupling due to the semantics of the system.
+Isso ajuda com o padrão de baixo acoplamento, bem como, embora o nosso projeto tenha alguns acoplamento devido à semântica do sistema.
 
-Examples are the class "Company", that could be an attribute of a Busline, but we decided to make it an entity, the class "ReviewType" that could be an attribute of the review and etc.
+Exemplos disso são a classe "Companhia", que poderia ser um atributo de uma linha de ônibus, mas decidimos torná-la uma entidade, a classe "ReviewType" que poderia ser um atributo da revisão e etc.
 
-##### Indirection:
+##### Indireção:
 
-Examples of indirection standard can be seen in the relations between "BusinemeUser" - Review - Review type and "BusinemeUser" - "Favorite" - "Busline". Delegating an responsibility mediator also helps to support low coupling and cohesion.
+Exemplos do padrão indireção podem ser visto nas relações entre "BusinemeUser" - "Review" - "ReviewType" - "BusinemeUser" - "Favorite" - "Busline". Delegando um mediador de responsabilidade também ajuda a suportar baixo acoplamento e coesão.
 
-##### Information Expert:
+##### Especialista na informação:
 
-Our biggest example of Information Expert is the class Post that handles the information and methods related to posts made by an User about an Busline. Its information and methods could be inside the Busline class but that would lower the cohesion and increase coupling.
+Nosso maior exemplo de Especialista na Informação é a classe "Pos"t que manipula a informação e métodos relacionados com a postagens feitas por um Usuário sobre uma linha de ônibus. Sua informações e métodos poderia estar dentro da classe "Busline", mas isso iria diminuir a coesão e aumentar o acoplamento.
 
-##### Polymorphism:
+##### Polimorfismo:
 
-Since all the models inherit the methods of the "BusinemeModel", some of them will stay the same (like save or delete), but some will change implementation for each class context. With this polymorphic operations, we can delegate specific behavior to classes, and even though inheritance will increase coupling, polymorphism  will lower it.   
-
+Uma vez que todos as models herdam os métodos da "BusinemeModel", alguns delas permanecerão as mesmas (como salvar ou excluir), mas alguns vão mudar sua implementação a cada contexto de classe especializada. Com estas operações polimórficas, podemos delegar comportamento específico para as classes, e mesmo que a herança vá aumentar o acoplamento, o polimorfismo irá abaixá-lo.
