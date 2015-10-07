@@ -180,7 +180,7 @@ F
 [Z](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#z)
 
 ------
-<h5> _forge_ </h5> Um _site_ de hospedagens de repositórios de _software_, que normalmente utilizam controles de versão em seu auxílio.
+<h5> * _Forge_ </h5> Um _site_ de hospedagens de repositórios de _software_, que normalmente utilizam controles de versão em seu auxílio.
 
 <h5> _framework_ </h5> Uma abstração em _software_ que provê funcionalidades genéricas que podem ser reutilizadas pelo _software_ que está o utilizando. No projeto **bolanofut**, o [framework](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#-framework-) [Rails](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#-ruby-on-rails-) será utilizado.
 
