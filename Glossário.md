@@ -213,7 +213,7 @@ G
 [Z](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#z)
 
 ------
-<h5> * _GitHub_ </h5> Uma dos mais conhecidos e utilizados [forges](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#-forge-) atualmente. Hospedará o repositório do _software_ **Busineme**.
+<h5> * _GitHub_ </h5> Uma dos mais conhecidos e utilizados forges atualmente. Hospedará o repositório do _software_ **Busineme**.
 <h5> * _Git_ </h5> Um versionador de _software_, será utilizado como ferramenta de controle de versão do _software_ **Busineme**. Foi criado por Linus Torvalds (criador do _Linux_).
 
 
@@ -365,6 +365,8 @@ K
 [Z](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#z)
 
 -------
+<h5> * _Login_ </h5> Modo do usuário acessar o sistema, pode ser entendido como login.
+<h5> * _Logout_ </h5> Saída do usuário do sistema, pode ser entendido como o logout.
 
 # M
 [A](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#a)
