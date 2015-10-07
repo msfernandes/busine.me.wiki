@@ -14,7 +14,7 @@ Exemplos disso são a classe "Companhia", que poderia ser um atributo de uma lin
 
 ##### Indireção:
 
-Exemplos do padrão indireção podem ser visto nas relações entre "BusinemeUser" - "Review" - "ReviewType" - "BusinemeUser" - "Favorite" - "Busline". Delegando um mediador de responsabilidade também ajuda a suportar baixo acoplamento e coesão.
+Exemplos do padrão indireção podem ser visto nas relações entre "BusinemeUser" - "Review" - "ReviewType", e também em "BusinemeUser" - "Favorite" - "Busline". Delegando um mediador de responsabilidade também ajuda a suportar baixo acoplamento e coesão.
 
 ##### Especialista na informação:
 
