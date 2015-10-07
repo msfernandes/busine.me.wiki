@@ -1,16 +1,5 @@
 * **[[Home]]**
-* **Documentos de Projeto**
-    * [[Equipe]]
-    * [[Ferramentas]]
-    * [[Plano de Iteração]]
-    * [[Licença]]
-* **Documentos de Negócio**
-    * [[Documento de Visão]]
-    * [[Modelo de Domínio]]
-    * [[Especificação Suplementar]]
-    * [[Regras de Negócio]]
-    * [[Protótipos]]
-    * [[Glossário]]<br>
+* **[[Glossário]]**<br>
 [A](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#a)
 [B](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#b)
 [C](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#c)
@@ -37,6 +26,17 @@
 [X](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#x)
 [Y](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#y)
 [Z](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#z)
+* **Documentos de Projeto**
+    * [[Equipe]]
+    * [[Ferramentas]]
+    * [[Plano de Iteração]]
+    * [[Licença]]
+* **Documentos de Negócio**
+    * [[Documento de Visão]]
+    * [[Modelo de Domínio]]
+    * [[Especificação Suplementar]]
+    * [[Regras de Negócio]]
+    * [[Protótipos]]
 * **Documentos de Design**
     * [[Diagrama de Classes]]
     * [[Especificação de Casos de Uso]]
