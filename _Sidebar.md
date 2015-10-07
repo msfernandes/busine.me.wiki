@@ -10,7 +10,7 @@
     * [[Especificação Suplementar]]
     * [[Regras de Negócio]]
     * [[Protótipos]]
-    * [[Glossário](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#a)]
+    * [[Glossário]]
 >
 [A](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#a)
 [B](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#b)
