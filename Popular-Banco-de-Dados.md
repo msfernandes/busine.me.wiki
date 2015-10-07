@@ -11,3 +11,5 @@ $ from importer.parser import Parser
 $ p = Parser()
 $ p.import_data()
 ```
+
+* Depois disso é só aguardar a transferência dos dados.
