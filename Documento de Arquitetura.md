@@ -1,5 +1,3 @@
-## Documento de Arquitetura
-
 ## Finalidade
 
 Este documento apresenta uma visão geral da arquitetura do software, ou seja, o modo como este é implementado. Por meio de diferentes tipos de visões que se propõem a demonstrar aspectos da arquitetura.
@@ -11,3 +9,11 @@ Neste documento pretende-se mostrar os principais aspectos da arquitetura do sis
 ### Model-View-Controller(MVC)
 
 O padrão escolhido para a arquitetura foi o MVC (model, view ,controller), padrão que permite que o usuário interaja apenas com camada view reservando todo o código para o desenvolvedor. O MVC é uma arquitetura, ou padrão de projeto, que permite dividir o sistema em camadas permitindo a resolução de problemas futuros independente de sua complexidade.
+
+
+### Visão Lógica
+
+
+####Diagrama de Colaboração
+
+[[images/colaboracao.png]]
