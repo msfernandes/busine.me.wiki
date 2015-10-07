@@ -795,3 +795,8 @@ Y
 [X](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#x)
 [Y](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#y)
 Z
+
+#### Referências
+[1. Artefato:  Glossário - Wthreex](http://www.wthreex.com/rup/portugues/process/artifact/ar_gloss.htm)<br>
+[2. Glossary - KanJam](https://github.com/KanJam/Finpy/wiki/Glossary)<br>
+[3. Glossário - BolaNoFut](https://github.com/bolanofut/bolanofut/wiki/Gloss%C3%A1rio)
