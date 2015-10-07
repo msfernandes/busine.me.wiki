@@ -60,6 +60,7 @@ B
 [Z](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#z)
 
 ------
+<h5> * _Browser_ </h5> Navegador utilizado para acessar à internet.
 
 # C
 [A](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#a)
@@ -90,6 +91,7 @@ C
 [Z](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#z)
 
 ------
+<h5> * _Check-in_ </h5> Momento em que o usuario envia sua localização.
 
 # D
 [A](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#a)
@@ -120,6 +122,9 @@ D
 [Z](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#z)
 
 ------
+<h5> * _DFTrans_ </h5> Transporte Urbano do Distrito Federal.
+
+<h5> * _DF_ </h5> Distrito Federal.
 
 # E
 [A](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#a)
@@ -486,6 +491,8 @@ P
 [Z](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#z)
 
 -----
+<h5> * _Post_ </h5> Comentário feito pelo usuario em realação a dado ônibus.
+<h5> * _Ponto de ônibus_ </h5> Local  no qual o usuário viu dado ônibus passar.
 
 # Q
 [A](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#a)
@@ -547,7 +554,7 @@ R
 
 -----
 <h5> * _Requisitos_ </h5> Necessidades e características de um determinado _software_.
-
+<h5> * _Review_ </h5> Avaliação de um usuário realizada por outro.
 
 # S
 [A](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#a)
@@ -613,6 +620,7 @@ T
 
 <h5>* _Testes unitários_</h5> Um tipo de teste muito comum, que testa classes únicas. Este tipo de teste é bem mais simples que o de integração, e não testa tão bem uma execução completa de uma funcionalidade pelo sistema e seus atores. Contudo, é muito util, principalmente para quando são feitas mudanças no código.
 
+<h5> * _Terminal_ Ponto de partida ou chegada de um determinado ônibus.   
 
 # U
 [A](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#a)
