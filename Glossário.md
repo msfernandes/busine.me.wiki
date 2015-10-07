@@ -182,7 +182,7 @@ F
 ------
 <h5> * _Forge_ </h5> Um _site_ de hospedagens de repositórios de _software_, que normalmente utilizam controles de versão em seu auxílio.
 
-<h5> _framework_ </h5> Uma abstração em _software_ que provê funcionalidades genéricas que podem ser reutilizadas pelo _software_ que está o utilizando. No projeto **bolanofut**, o [framework](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#-framework-) [Rails](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#-ruby-on-rails-) será utilizado.
+<h5> * _Framework_ </h5> Uma abstração em _software_ que provê funcionalidades genéricas que podem ser reutilizadas pelo _software_ que está o utilizando. No projeto **Busineme**, o framework Django será utilizado.
 
 # G
 [A](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#a)
@@ -213,10 +213,8 @@ G
 [Z](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#z)
 
 ------
-<h5> _gem_ </h5> Um componente/pacote totalmente desacoplado, que pode ser reutilizado por diferentes _softwares_. O próprio _Rails_ é uma _gem_, que utiliza outro conjunto de _gems_. No _software_ **bolanofut**, dezenas de _gems_ são utilizadas.
-
-<h5> _GitHub_ </h5> Uma das maiores e melhores [forges](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#-forge-) atualmente. Hospedará o repositório do _software_ **bolanofut**.
-<h5> _git_ </h5> Provavelmente o melhor versionador de _software_ da história, será utilizado como ferramenta de controle de versão do _software_ **bolanofut**. Foi criado por Linus Torvalds (criador do _Linux_).
+<h5> * _GitHub_ </h5> Uma dos mais conhecidos e utilizados [forges](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#-forge-) atualmente. Hospedará o repositório do _software_ **Busineme**.
+<h5> * _Git_ </h5> Um versionador de _software_, será utilizado como ferramenta de controle de versão do _software_ **Busineme**. Foi criado por Linus Torvalds (criador do _Linux_).
 
 
 # H
@@ -397,7 +395,7 @@ M
 [Z](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#z)
 
 -------
-<h5> _milestone_ </h5> O termo _milestone_, comumente usado, se refere a um período que é finalizado por um marco importante do projeto. No caso do **bolanofut**, as _milestones_ irão quase sempre ter como marco o fim de uma iteração.
+<h5> * _Milestone_ </h5> O termo _milestone_, comumente usado, se refere a um período que é finalizado por um marco importante do projeto. No caso do **Busineme**, as _milestones_ irão quase sempre ter como marco o fim de uma iteração.
 
 # N
 [A](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#a)
@@ -546,13 +544,8 @@ R
 [Z](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#z)
 
 -----
-<h5> _requisitos_ </h5> Necessidades e características de um determinado _software_.
+<h5> * _Requisitos_ </h5> Necessidades e características de um determinado _software_.
 
-<h5> _Ruby_ </h5> <img src="https://coderdojo.com/wp-content/uploads/2015/03/Ruby.png" align="left" height="48" width="48" > <br>
-Linguagem de programação utilizada para o desenvolvimento do **bolanofut**.
-
-<h5> _Ruby on Rails_ </h5><img src="https://upload.wikimedia.org/wikipedia/en/thumb/e/e9/Ruby_on_Rails.svg/791px-Ruby_on_Rails.svg.png" align="left" height="48" width="48" > <br><br>
-Linguagem de programação [Ruby](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#-ruby-) utilizada com o [framework](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#-framework-) _Rails_. O projeto será desenvolvido utilizando esta tecnologia.
 
 # S
 [A](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#a)
@@ -583,7 +576,7 @@ S
 [Z](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#z)
 
 -----
-<h5> _stakeholder_ </h5> Qualquer pessoa que seja influenciada, ou que esteja interessada, num dado projeto. 
+<h5> * _Stakeholder_ </h5> Qualquer pessoa que seja influenciada, afetada, relacionada ou interessada, num dado projeto. 
 
 # T
 [A](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#a)
@@ -614,9 +607,9 @@ T
 [Z](https://github.com/msfernandes/busine.me/wiki/Gloss%C3%A1rio#z)
 
 -----
-<h5>_testes de integração_</h5> Um tipo de teste efetivo, caracterizado pela combinação (integração) de módulos distintos, simulando como as ações seriam feitas pelo sistema e seus atores.
+<h5>* _Testes de integração_</h5> Um tipo de teste efetivo, caracterizado pela combinação (integração) de módulos distintos, simulando como as ações seriam feitas pelo sistema e seus atores.
 
-<h5>_testes unitários_</h5> Um tipo de teste muito comum, que testa classes únicas. Este tipo de teste é bem mais simples que o de integração, e não testa tão bem uma execução completa de uma funcionalidade pelo sistema e seus atores. Contudo, é muito util, principalmente para quando são feitas mudanças no código.
+<h5>* _Testes unitários_</h5> Um tipo de teste muito comum, que testa classes únicas. Este tipo de teste é bem mais simples que o de integração, e não testa tão bem uma execução completa de uma funcionalidade pelo sistema e seus atores. Contudo, é muito util, principalmente para quando são feitas mudanças no código.
 
 
 # U
