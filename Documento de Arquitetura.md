@@ -18,7 +18,15 @@ No Busine.me ainda temos mais uma camada, a camada de **Parser**.
 
 * **Parser:** responsável por popular o banco com os dados do governo.
 
+#### Metas e Restrições da Arquitetura
 
+As restrições em relação a arquitetura do sistema são:
+
+* Será desenvolvido em Python 3 com o framework Django 1.8.4.
+* Banco de dados PostgreSQL, para ambiente de produção, e SQLite, para ambiente de desenvolvimento.
+* Será disponibilizado na web, com isto o usuário vai ter acesso somente quando estiver online.
+* Deverá ser utilizada a arquitetura MVC.
+* Deverá estar disponível 24h/dia, todos os dias.
 
 ### Visão Lógica
 
