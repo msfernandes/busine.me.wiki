@@ -14,7 +14,7 @@
 
 ###UC04 - Visualizar Linha (Profile)
 
-* [[Contrato8 - visualisar_linha]]
+* [[Contrato8 - visualizar_linha]]
 
 ###UC05 - Favoritar Linha
 
