@@ -39,6 +39,7 @@
     * [[Protótipos]]
 * **Documentos de Design**
     * [[Diagrama de Classes]]
+    * [[Diagrama de Sequência]]
     * [[Especificação de Casos de Uso]]
     * [[Documento de Arquitetura]]
     * [[Contratos de Operações]]
