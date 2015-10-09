@@ -44,3 +44,10 @@ Este documento contém os requisitos que não foram documentados nos casos de us
     * 1 CPU
     * 512 MB de memória RAM
     * 20 GB SSD Disk
+
+
+###NFR Framework
+
+Para melhor visualização dos requisitos não-funcionais do projeto, temos o diagrama abaixo:
+
+[[images/nfr.png]]
