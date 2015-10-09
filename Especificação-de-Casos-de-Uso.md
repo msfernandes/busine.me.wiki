@@ -18,4 +18,4 @@
 
 > UC-07: [Avaliar Post](UC-07)
 
-> UC-08: [Parser de Dados](UC-08)
+> UC-08: [Popular Banco](UC-08)
