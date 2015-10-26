@@ -40,6 +40,7 @@
 * **Documentos de Design**
     * [[Diagrama de Classes]]
     * [[Diagrama de Sequência]]
+    * [[Padrões de Projeto]]
     * [[Especificação de Casos de Uso]]
     * [[Documento de Arquitetura]]
     * [[Contratos de Operações]]
