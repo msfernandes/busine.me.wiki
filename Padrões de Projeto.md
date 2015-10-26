@@ -14,8 +14,20 @@ Para resolver esse problema, foi adoto o padrão **Template Method**, onde defin
 * os métodos *url()* e *api_model()* como métodos abstratos, que devem ser implementados para cada recurso
 * os métodos *get_list(json)* e *json_to_object(json, clz)* como métodos que podem ser sobrescritos, mas possuem um comportamento padrão.
 
-[[images/template-method.png]]
+<center>[[images/template-method.png]]</center>
 
 Ainda dentro do contexto do consumo da API, temos outro problema: uma API com muitos recursos significa que teremos muitas classes para consumir essa API! Portanto, seria interessante centralizar todas as formas de consumo em uma só classe. Para isso, utilizamos o padrão **Facade**, onde a classe *BusinemeAPI* centraliza todas as formas de consumo da API: atualmente, CompanyAPI, BuslineAPI e TerminalAPI.
 
-[[images/facade.png]]
+<center>[[images/facade.png]]</center>
+
+---
+
+###Confiabilidade do Sistema
+
+Para garantir o funcionamento de algumas das funcionalidades do sistema, concluímos que era necessário haver redundância de dados, utilizando um banco de dados local e uma API RestFUL. Mas o problema encontrado foi, justamente, saber quando buscar os dados no banco o local e quando buscar os dados na API remota.
+
+Para isso, utilizamos o padrão **Adapter**, onde teremos uma classe *BusinemeModel*, que conterá um conjunto de métodos que servirão de interface padronizada com a camada de persistência. As outras models do sistema irão herdar as características de *BusinemeModel* e irão implementar os métodos de consulta, que podem ou não buscar do banco local, tendo como ordem de prioridade a consulta à API, caso não seja possível, a consulta ao banco local.
+
+O diagrama abaixo exemplifica o padrão **Adapter**, usando a model *Busline*.
+
+[[images/adapter.png]]
