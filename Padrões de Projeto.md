@@ -8,7 +8,7 @@ Consumir os recursos de uma API RestFUL é uma tarefa repetitiva, onde, para cad
 
 Entretanto, a forma com que o JSON é transformado em objeto pode variar de acordo com o recurso. Busline, por exemplo, possui em seus atributos outras models (Company e Terminal), que chegam por meio do mesmo JSON e também devem ser transformados em objetos, fazendo com que a implementação não seja exatamente igual, apesar do algorítmo ser o mesmo dos outros recursos.
 
-Para resolver esse problema, foi adoto o padrão **Template Method**, onde definimos: 
+Para resolver esse problema, foi adoto o padrão **Template Method**, onde definimos:
 
 * os métodos *all()* e *filter()* como os métodos templates
 * os métodos *url()* e *api_model()* como métodos abstratos, que devem ser implementados para cada recurso
@@ -31,3 +31,21 @@ Para isso, utilizamos o padrão **Adapter**, onde teremos uma classe *BusinemeMo
 O diagrama abaixo exemplifica o padrão **Adapter**, usando a model *Busline*.
 
 [[images/adapter.png]]
+
+
+---
+
+###Rankeamento de Usuário
+
+Para conseguir determinar um momento em que o usuário fosse rankeado no nosso sistema,
+utilizamos o padrão **Observer**.
+
+Este padrão de projeto consiste em ter um "observador" que monitora uma determinada ação
+e notifica quem estiver de "ouvinte" para esta ação. Com isso, fizemos uso dos sinais do
+*Django*, que fazem o papel do *Observer*, definindo **calculate_position** como *Listener*
+para quando houver atualização ou criação de usuários, onde a partir da pontuação que este
+usuário possui, é possível definir um ranking.
+
+O trecho de código abaixo demonstra nosso uso do padrão **Observer**:
+
+[[images/observer.png]]
